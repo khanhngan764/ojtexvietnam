@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+:root {
+  --ojx-primary: #274E91;
+  --ojx-primary-hover: #1E3D73;
+  --ojx-primary-soft: #EEF4FC;
+  --ojx-steel-light: #9DB8E8;
+  --ojx-eco: #2D6A4F;
+  --ojx-eco-soft: #ECF4F0;
+  --ojx-surface: #F8FAFC;
+  --ojx-surface-alt: #F4F6FA;
+  --ojx-ink: #0F172A;
+  --ojx-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    color: var(--ojx-ink);
+    background-color: var(--ojx-surface);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  ::selection {
+    background-color: var(--ojx-primary);
+    color: #ffffff;
+  }
+}
+
+.ojx-sheen {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  width: 50%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.08) 25%,
+    rgba(255, 255, 255, 0.36) 50%,
+    rgba(255, 255, 255, 0.08) 75%,
+    transparent 100%
+  );
+  transform: translateX(-160%) skewX(-22deg);
+  transition: transform 0.6s var(--ojx-ease);
+  pointer-events: none;
+}
+
+.group:hover .ojx-sheen {
+  transform: translateX(320%) skewX(-22deg);
+}
+
+@keyframes ojxFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ojx-fade-in {
+  animation: ojxFadeIn 260ms var(--ojx-ease) both;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+
+  header,
+  footer,
+  .ojx-no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0F172A !important;
+  }
+
+  section {
+    border: none !important;
+    background: #ffffff !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .ojx-sheen {
+    display: none;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Ojitext Việt Nam",
+  "description": "Giải pháp bao bì giấy và thùng carton tiêu chuẩn Nhật Bản tại Việt Nam — Giới thiệu, Sản phẩm, Thành viên, Tin tức và Liên hệ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
