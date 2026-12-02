@@ -211,7 +211,7 @@ export function ProductsSection() {
                 >
                   <Link
                     to={`/san-pham/${product.id}`}
-                    className={`block relative overflow-hidden bg-slate-50 border-b border-slate-200 ${
+                    className={`ojx-img-glare group/img block relative overflow-hidden bg-slate-50 border-b border-slate-200 ${
                       isSpotlight ? 'aspect-[16/10]' : 'aspect-[4/3]'
                     }`}
                   >
@@ -221,7 +221,7 @@ export function ProductsSection() {
                           src={product.image}
                           alt={product.name}
                           fallbackLabel={product.name}
-                          className="w-full h-full object-cover transition-transform duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.07]"
+                          className="w-full h-full object-cover transition-transform duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/img:scale-[1.06]"
                         />
                         <span aria-hidden="true" className="ojx-sheen" />
                         <div

@@ -75,8 +75,8 @@ export function TeamSection({ initialView = 'leadership' }: TeamSectionProps) {
         </div>
 
         {/* Collaborative Studio Feature Banner */}
-        <div className="group grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 mb-10 bg-white border border-slate-200 rounded-xl overflow-hidden items-stretch">
-          <div className="relative lg:col-span-6 min-h-[260px] lg:min-h-[340px] overflow-hidden">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 mb-10 bg-white border border-slate-200 rounded-xl overflow-hidden items-stretch">
+          <div className="ojx-img-glare group/img relative lg:col-span-6 min-h-[260px] lg:min-h-[340px] overflow-hidden">
             <ResilientImage
               src="/src/assets/images/team_leadership_studio_1796010688622.jpg"
               alt={
@@ -85,7 +85,7 @@ export function TeamSection({ initialView = 'leadership' }: TeamSectionProps) {
                   : 'Đội ngũ kỹ sư bao bì Việt Nam và Nhật Bản của Ojitex Việt Nam cùng nghiên cứu mẫu thiết kế'
               }
               fallbackLabel="Ojitex Engineering Teams"
-              className="w-full h-full object-cover transition-transform duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.06]"
+              className="w-full h-full object-cover transition-transform duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/img:scale-[1.06]"
             />
             <span aria-hidden="true" className="ojx-sheen" />
           </div>

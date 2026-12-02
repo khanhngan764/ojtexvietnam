@@ -107,7 +107,7 @@ export function SolutionsShowcase() {
             role="tabpanel"
             className="ojx-fade-in lg:col-span-7 bg-white border border-slate-200 rounded-xl overflow-hidden flex flex-col shadow-xs"
           >
-            <div className="group aspect-[16/9] bg-slate-100 border-b border-slate-200 overflow-hidden relative">
+            <div className="ojx-img-glare group aspect-[16/9] bg-slate-100 border-b border-slate-200 overflow-hidden relative">
               <ResilientImage
                 src={activeSolution.image}
                 alt={`${activeSolution.englishName} — ${activeTitle}`}

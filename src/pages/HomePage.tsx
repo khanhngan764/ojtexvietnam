@@ -48,7 +48,7 @@ export function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             {/* Left: Craftsmanship Image with 0.2s Zoom + Sheen */}
             <div className="lg:col-span-5">
-              <div className="group relative aspect-[4/5] sm:aspect-[4/3] lg:aspect-[4/5] rounded-xl overflow-hidden border border-slate-200 bg-slate-100">
+              <div className="ojx-img-glare group relative aspect-[4/5] sm:aspect-[4/3] lg:aspect-[4/5] rounded-xl overflow-hidden border border-slate-200 bg-slate-100">
                 <ResilientImage
                   src="/src/assets/images/about_oji_craftsmanship_1796010687569.jpg"
                   alt={
@@ -210,7 +210,7 @@ export function HomePage() {
                 >
                   <Link
                     to={`/san-pham/${product.id}`}
-                    className="relative block aspect-[4/3] bg-slate-50 border-b border-slate-200 overflow-hidden"
+                    className="ojx-img-glare group/img relative block aspect-[4/3] bg-slate-50 border-b border-slate-200 overflow-hidden"
                   >
                     {product.image ? (
                       <>
@@ -218,7 +218,7 @@ export function HomePage() {
                           src={product.image}
                           alt={product.name}
                           fallbackLabel={product.name}
-                          className="w-full h-full object-cover transition-transform duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.07]"
+                          className="w-full h-full object-cover transition-transform duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/img:scale-[1.06]"
                         />
                         <span aria-hidden="true" className="ojx-sheen" />
                         <div
@@ -446,13 +446,13 @@ export function HomePage() {
                 {leadNews.image && (
                   <Link
                     to={`/tin-tuc/${leadNews.id}`}
-                    className="relative block aspect-[16/9] bg-slate-100 border-b border-slate-200 overflow-hidden"
+                    className="ojx-img-glare group/img relative block aspect-[16/9] bg-slate-100 border-b border-slate-200 overflow-hidden"
                   >
                     <ResilientImage
                       src={leadNews.image}
                       alt={leadNews.title}
                       fallbackLabel={leadNews.title}
-                      className="w-full h-full object-cover transition-transform duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.06]"
+                      className="w-full h-full object-cover transition-transform duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/img:scale-[1.06]"
                     />
                     <span aria-hidden="true" className="ojx-sheen" />
                     <div

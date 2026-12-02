@@ -71,7 +71,7 @@ export function EnhancedMediaFrame({
         ref={frameRef}
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
-        className={`group relative w-full min-w-0 overflow-hidden rounded-xl border border-slate-200 bg-slate-100 ${aspectClass}`}
+        className={`ojx-img-glare group relative w-full min-w-0 overflow-hidden rounded-xl border border-slate-200 bg-slate-100 ${aspectClass}`}
         style={{
           ['--img-tx' as string]: '0px',
           ['--img-ty' as string]: '0px',

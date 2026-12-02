@@ -72,7 +72,7 @@ export function ProductDetailPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             {/* Visual / Technical Diagram */}
             <div className="lg:col-span-6 bg-white border border-slate-200 rounded-xl overflow-hidden">
-              <div className="group relative aspect-[4/3] bg-slate-50 overflow-hidden">
+              <div className="ojx-img-glare group relative aspect-[4/3] bg-slate-50 overflow-hidden">
                 {product.image ? (
                   <>
                     <ResilientImage

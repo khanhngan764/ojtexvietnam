@@ -116,13 +116,13 @@ export function NewsSection() {
               {leadArticle.image && (
                 <Link
                   to={`/tin-tuc/${leadArticle.id}`}
-                  className="relative block aspect-[16/9] bg-slate-100 border-b border-slate-200 overflow-hidden"
+                  className="ojx-img-glare group/img relative block aspect-[16/9] bg-slate-100 border-b border-slate-200 overflow-hidden"
                 >
                   <ResilientImage
                     src={leadArticle.image}
                     alt={leadArticle.title}
                     fallbackLabel={leadArticle.title}
-                    className="w-full h-full object-cover transition-transform duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.06]"
+                    className="w-full h-full object-cover transition-transform duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/img:scale-[1.06]"
                   />
                   <span aria-hidden="true" className="ojx-sheen" />
                   <div

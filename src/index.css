@@ -38,26 +38,54 @@
   }
 }
 
+@keyframes ojxShiningGlare {
+  0% {
+    transform: translateX(-125%) skewX(-25deg);
+    opacity: 0;
+  }
+  14% {
+    opacity: 1;
+  }
+  84% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(125%) skewX(-25deg);
+    opacity: 0;
+  }
+}
+
 .ojx-sheen {
   position: absolute;
   inset: 0;
-  z-index: 10;
-  width: 50%;
+  z-index: 15;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(-125%) skewX(-25deg);
   background: linear-gradient(
     90deg,
-    transparent 0%,
-    rgba(255, 255, 255, 0.08) 25%,
-    rgba(255, 255, 255, 0.36) 50%,
-    rgba(255, 255, 255, 0.08) 75%,
-    transparent 100%
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0) 24%,
+    rgba(255, 255, 255, 0.16) 38%,
+    rgba(255, 255, 255, 0.56) 50%,
+    rgba(255, 255, 255, 0.16) 62%,
+    rgba(255, 255, 255, 0) 76%,
+    rgba(255, 255, 255, 0) 100%
   );
-  transform: translateX(-160%) skewX(-22deg);
-  transition: transform 0.6s var(--ojx-ease);
-  pointer-events: none;
+  will-change: transform, opacity;
 }
 
-.group:hover .ojx-sheen {
-  transform: translateX(320%) skewX(-22deg);
+.ojx-img-glare:hover .ojx-sheen {
+  animation: ojxShiningGlare 0.72s var(--ojx-ease) forwards;
+}
+
+.ojx-img-glare img {
+  transition: transform 0.2s var(--ojx-ease), filter 0.2s var(--ojx-ease);
+}
+
+.ojx-img-glare:hover img {
+  transform: scale(1.06);
+  filter: brightness(1.04) contrast(1.02);
 }
 
 @keyframes ojxFadeIn {

@@ -58,7 +58,7 @@ export function AboutSection() {
 
         {/* Main Content Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
-          <div className="group relative lg:col-span-5 rounded-xl overflow-hidden border border-slate-200 bg-slate-50 min-h-[280px] lg:min-h-[420px]">
+          <div className="ojx-img-glare group relative lg:col-span-5 rounded-xl overflow-hidden border border-slate-200 bg-slate-50 min-h-[280px] lg:min-h-[420px]">
             <ResilientImage
               src="/src/assets/images/about_oji_craftsmanship_1796010687569.jpg"
               alt={

@@ -59,7 +59,7 @@ export function NewsDetailPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white border border-slate-200 rounded-xl overflow-hidden p-6 sm:p-10">
             {article.image && (
-              <div className="group relative aspect-[16/9] rounded-lg overflow-hidden border border-slate-200 mb-8">
+              <div className="ojx-img-glare group relative aspect-[16/9] rounded-lg overflow-hidden border border-slate-200 mb-8">
                 <ResilientImage
                   src={article.image}
                   alt={article.title}
