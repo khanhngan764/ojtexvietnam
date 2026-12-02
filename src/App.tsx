@@ -64,10 +64,15 @@ function AppShell() {
           <Route path="/" element={<HomePage />} />
           <Route path="/gioi-thieu" element={<AboutPage />} />
           <Route path="/gioi-thieu-chung.html" element={<AboutSubPage section="overview" />} />
+          <Route path="/gioi-thieu-chung" element={<AboutSubPage section="overview" />} />
           <Route path="/lich-su-hinh-thanh.html" element={<AboutSubPage section="history" />} />
+          <Route path="/lich-su-hinh-thanh" element={<AboutSubPage section="history" />} />
           <Route path="/su-menh-tam-nhin.html" element={<AboutSubPage section="mission-vision" />} />
+          <Route path="/su-menh-tam-nhin" element={<AboutSubPage section="mission-vision" />} />
           <Route path="/gia-tri-cot-loi.html" element={<AboutSubPage section="core-values" />} />
+          <Route path="/gia-tri-cot-loi" element={<AboutSubPage section="core-values" />} />
           <Route path="/chung-nhan-dat-duoc.html" element={<AboutSubPage section="certifications" />} />
+          <Route path="/chung-nhan-dat-duoc" element={<AboutSubPage section="certifications" />} />
           <Route path="/san-pham" element={<ProductsPage />} />
           <Route path="/san-pham/:id" element={<ProductDetailPage />} />
           <Route
