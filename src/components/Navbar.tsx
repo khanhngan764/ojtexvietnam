@@ -228,13 +228,13 @@ export function Navbar() {
         <Link
           to="/"
           onClick={() => setMobileOpen(false)}
-          className="group relative py-1 inline-flex items-center gap-2 xl:gap-2.5 font-display text-[15px] xl:text-[17px] font-bold tracking-tight text-slate-900 hover:text-[#142E5C] transition-colors duration-200 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#274E91] rounded"
+          className="group relative py-1 inline-flex items-center gap-2 xl:gap-2.5 font-display text-[15px] xl:text-[17px] font-bold tracking-tight text-slate-900 hover:text-[#B58124] transition-colors duration-200 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#274E91] rounded"
         >
           <OjitexMark className="w-6 h-6 xl:w-7 xl:h-7 shrink-0 transition-transform duration-200 group-hover:scale-105" />
-          <span>Ojtex (Việt Nam) Co., Ltd.</span>
+          <span>Ojitex (Việt Nam) Co., Ltd.</span>
           <span
             aria-hidden="true"
-            className="absolute left-0 right-0 bottom-0 h-[2px] rounded-full bg-[#142E5C] scale-x-0 group-hover:scale-x-100 group-focus-visible:scale-x-100 transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] origin-center"
+            className="absolute left-0 right-0 bottom-0 h-[2px] rounded-full bg-[#B58124] scale-x-0 group-hover:scale-x-100 group-focus-visible:scale-x-100 transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] origin-center"
           />
         </Link>
 
